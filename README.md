@@ -69,7 +69,7 @@ Trata-se de um projeto **100% autoral**, desenvolvido com o objetivo de praticar
 
 <p align="center">
   Lucas Benfatti <br>
-  📍 Santos - SP
+  📍 SP - Brasil
 </p>
 
 ---
